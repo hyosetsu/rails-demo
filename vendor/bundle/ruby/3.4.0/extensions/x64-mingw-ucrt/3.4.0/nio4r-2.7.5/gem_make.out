@@ -1,0 +1,18 @@
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-rmi8sd sitelibdir\=./.gem.20251222-24668-rmi8sd clean
+make: *** ターゲット 'clean' を make するルールがありません.  中止.
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-rmi8sd sitelibdir\=./.gem.20251222-24668-rmi8sd
+make: 'all' に対して行うべき事はありません.
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-rmi8sd sitelibdir\=./.gem.20251222-24668-rmi8sd install
+make: 'install' に対して行うべき事はありません.
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/nio4r-2.7.5/ext/nio4r
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-rmi8sd sitelibdir\=./.gem.20251222-24668-rmi8sd clean
+make: *** ターゲット 'clean' を make するルールがありません.  中止.

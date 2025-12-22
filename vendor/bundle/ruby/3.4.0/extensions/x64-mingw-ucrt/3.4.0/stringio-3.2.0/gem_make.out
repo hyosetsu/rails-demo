@@ -1,0 +1,20 @@
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-loh47r sitelibdir\=./.gem.20251222-24668-loh47r clean
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-loh47r sitelibdir\=./.gem.20251222-24668-loh47r
+generating stringio-x64-mingw-ucrt.def
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-loh47r sitelibdir\=./.gem.20251222-24668-loh47r install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20251222-24668-loh47r
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251222-24668-loh47r sitelibdir\=./.gem.20251222-24668-loh47r clean

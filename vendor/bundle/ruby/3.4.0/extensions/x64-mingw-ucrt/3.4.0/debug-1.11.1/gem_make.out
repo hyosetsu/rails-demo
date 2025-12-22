@@ -1,0 +1,20 @@
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+C:/Ruby34-x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251222-9356-undaix sitelibdir\=./.gem.20251222-9356-undaix clean
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251222-9356-undaix sitelibdir\=./.gem.20251222-9356-undaix
+generating debug-x64-mingw-ucrt.def
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251222-9356-undaix sitelibdir\=./.gem.20251222-9356-undaix install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251222-9356-undaix/debug
+
+current directory: C:/Users/ktc/Documents/kagawa/ruby/rails-demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251222-9356-undaix sitelibdir\=./.gem.20251222-9356-undaix clean
